@@ -1,0 +1,13 @@
+# ignorar pastas
+node_modules/
+dist/
+.vscode/
+
+# ignorar arquivos específicos
+.env
+config.json
+
+# ignorar extensões de arquivo
+*.log
+*.tmp
+*.class
